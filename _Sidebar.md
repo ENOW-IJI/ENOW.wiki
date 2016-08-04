@@ -10,5 +10,5 @@
    * [[Device / Hardware]]
    * [[Dashboard]]
 4. [[Service Scenario]]
-5. [[Perfomance]]
+5. [[Expectation]]
 6. [[Conclusion]]
