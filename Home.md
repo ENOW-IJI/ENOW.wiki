@@ -1,6 +1,6 @@
 Welcome to the ENOW wiki!
 
-# 프로젝트 구성
+# 자료 조사
 
 1. [[개요]]
 2. [[개발동기]]
