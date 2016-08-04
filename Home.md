@@ -3,7 +3,7 @@ Welcome to the ENOW wiki!
 # 자료 조사
 
 1. [[Overview]]
-2. [[Motivation]]
+2. [[Motive]]
 3. [[Contents]]
    * [[System Architecture]]
    * [[Server]]
